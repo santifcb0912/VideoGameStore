@@ -1,0 +1,4 @@
+package com.videogamestore.demo.model;
+
+public class SaleItem {
+}
